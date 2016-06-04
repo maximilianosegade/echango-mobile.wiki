@@ -4,9 +4,9 @@ Producto {
 		"categorias": [],
 		"precios": [{ "comercio": "_idComercio",
 					"importe": "",
-					"fecha": ""
-		
-					}]
+					"fecha": ""		
+					}
+]
 }
 
 Comercio {
