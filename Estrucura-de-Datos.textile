@@ -45,6 +45,7 @@ Tarjetas{
 }
 ListaDeCompras{
 	"nombre":"",	
+"fecha":"",
 	"productos":[{"nombre":"",
 				"descripcion":"",
 				"cantidad":""
