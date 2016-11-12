@@ -51,23 +51,61 @@ ListaDeCompras{
 				"cantidad":""
 	}]
 }
-/*Meto acá realizadas, simuladas y chango, según el estado*/
-Compras {
-	"estado":""
-	"fecha":"",
-	"comercio": {
-				"nombre":"",
-				"longitud":"",
-				"latitud";""
-				},
-	"productos":[{"nombre":"",
-				"descripcion":"",
-				"cantidad":"",
-				"precio":"",
-				"descuento"
-	}],
-	"total":"",
-	"descuento":""
+/*Meto acá realizadas*/
+{
+  "_id": "14775953235252222",
+  "usuario": federico.gonzalezc@gmail.com,
+  "valorTotal": 160,
+  "descuentoTotal": 0,
+  "valorLista": 160,
+  "porcentajeDescuento": "0.00",
+  "cantidad_total_articulos" = 4,
+   "productos": [
+      {
+        "_id": "7891136052000",
+	"ean":"7891136052000",
+        "nombre": "Campari",
+       "cantidad": 2
+	"precio_lista":64,
+	"desc_valor":32,
+	"precio_final":32
+      },
+      {
+        "_id": "7790290001193",
+       "ean":"7790290001193",
+        "nombre": "Fernet Branca 750ml",
+        "cantidad": 2
+	"precio_lista":64,
+	"desc_valor":32,
+	"precio_final":32
+      }
+    ],
+  "comercio": {
+    "nombre": "Disco Castrobarros",
+    "direccion": "Castrobarros 166, caba, Argentina",
+    "nombrecadena": "Disco",
+    "latitud": "-34.613968",
+    "longitud": "-58.420387",
+    "provincia": "Capital Federal",
+    "localidad": "Almagro",
+    "_id": "2",
+    "_rev": "2-792015f2fa4330c3013a894890008501"
+  },
+  "fecha": "2016-10-27 19:08:43",  
+  "banco": {
+      "_id": 2,
+      "nombre": "Banco Nación"
+    },
+    "tarjeta": {
+      "_id": 2,
+      "nombre": "MasterCard"
+    },
+  "descuento": {
+    "_id": 2,
+    "nombre": "Comunidad COTO"
+  },
+  "correcta": true,
+  "_rev": "1-eb11703ed6e7155ac6cbf9f5b1da117e"
 }
 /*Datos del usuario*/
 Usuario{
